@@ -45,12 +45,4 @@ Para congelar o tempo, substitua `BIND(NOW() AS ?asOf)` por `VALUES ?asOf` com d
 
 **CQ39b altera dados.** Examine CQ39a antes e execute separadamente, de modo deliberado. A operação registra candidatos, não diagnósticos; não retira automaticamente candidatos antigos após novas evidências. Nesta revisão de arquivos, nenhuma atualização foi executada no GraphDB.
 
-## Documentação e avaliação
 
-O [mapa de identificadores](CQ_NUMBERING.md) preserva a numeração após a qualificação. As [decisões detalhadas](DECISIONS.pt.md) justificam os ajustes. A [validação local](validation/README.md) não substitui o registro das execuções no GraphDB.
-
-CQ14–CQ17 possuem implementações explícitas e constam no lote GraphDB arquivado; confira os hashes para relacionar os resultados à revisão consultada. A tabela da tese e o apêndice FR–CQ devem compartilhar os mesmos mapeamentos. Execução de consulta não prova consistência OWL completa, adequação de critérios ou validade educacional.
-
-## Registros de execução e primeiro uso
-
-O [lote GraphDB arquivado](graphdb-results/README.md) inclui CQ14–CQ17. Menções à necessidade de executar essas consultas descrevem o estado anterior ao lote; confira os hashes para relacionar uma revisão específica aos resultados. Para começar sem servidor, use o [exemplo local](../../docs/quickstart.md).

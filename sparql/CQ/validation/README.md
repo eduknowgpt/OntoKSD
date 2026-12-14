@@ -31,4 +31,3 @@ The synthetic files are test data, not empirical learner evidence. The activatio
 
 Use `../GRAPHDB_RUN_LOG.template.csv` to record each final execution. Its status is initially `not_recorded`; local results must not be copied there as live GraphDB results. Record the selected repository/graphs, ruleset, inferred-statement option, parameters, reference time and exported result. CQ39b is optional and modifies data; do not run it as part of a read-only batch.
 
-A complete thesis claim needs those execution records and separate checks of OWL consistency, path integrity, criteria adequacy and requirement-level coverage. The appendix mapping and question-family table must remain consistent.

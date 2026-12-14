@@ -77,9 +77,3 @@ Em 2026-10-31, os arquivos foram analisados e executados localmente com RDFLib/S
 - remover a ligação inversa do caso P3 retirou somente essa associação do resultado.
 
 Esses resultados verificam o comportamento das consultas sobre o cenário. **Não substituem a execução no GraphDB nem uma verificação de consistência OWL com os módulos importados.** Para a avaliação da tese, registre a versão da OntoKSD, a configuração de inferência do repositório e os resultados obtidos no GraphDB, preservando a identificação sintética dos dados.
-
-## Texto sugerido para a tese
-
-> A CQ11 foi avaliada por meio de um cenário sintético controlado, pois os ciclos de aplicação do CSP não produziram associações de ativação qualificadas como pré-requisitos. O cenário distingue competências pressupostas para participação em unidades instrucionais de competências tratadas como objetivos de aprendizagem, incluindo a reutilização da mesma competência em funções contextuais diferentes. A consulta recuperou as três associações esperadas e excluiu as ativações de controle no teste local. Esse resultado sustenta a capacidade de recuperação de pré-requisitos explicitamente representados no cenário examinado; não constitui evidência empírica de seu uso no CSP nem validação da necessidade pedagógica dos pré-requisitos propostos.
-
-O relato final deve incorporar os resultados da execução no GraphDB, sem confundi-los com o teste local já realizado.

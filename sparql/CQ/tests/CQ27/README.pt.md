@@ -69,9 +69,3 @@ O registro sem esquema mantém um vínculo ausente **no próprio julgamento**, m
 Em 2026-10-31, a verificação local com RDFLib/SPARQL 1.1, sem inferência OWL, confirmou todos os resultados esperados e os cinco casos de verificação. Foram examinados: o conjunto exato de três resultados da CQ27 original e de sua cópia delimitada por grafo; os cinco casos de controle; a repetição da carga; as referências às rubricas; e a diferença entre remover um esquema e remover um nível.
 
 Esse teste não substitui a execução no GraphDB nem uma verificação de consistência OWL com os módulos importados. O arquivo de consulta não avalia a correção pedagógica dos descritores, a suficiência do material ou a validade dos julgamentos. Na tese, identifique os dados como sintéticos e registre a versão da ontologia, a configuração de inferência e os resultados efetivos do GraphDB.
-
-## Texto sugerido para a tese
-
-> A CQ27 foi exercitada com um cenário sintético de interpretação de proficiência no nível dos constituintes. Dois julgamentos receberam níveis distintos, documentados por critérios específicos de conhecimento conceitual e habilidade de construção, sem propagação de uma nota global. Casos de controle verificaram a recuperação de um registro com nível e sem esquema, a exclusão de um registro sem nível e a distinção entre julgamentos de constituintes e de competência completa. A avaliação examina o comportamento da consulta sobre atribuições explícitas e a visibilidade de informação ausente; não constitui validação empírica dos critérios nem dos níveis propostos.
-
-Acrescente ao relato os resultados observados no GraphDB após executar os arquivos 02 e 03.
